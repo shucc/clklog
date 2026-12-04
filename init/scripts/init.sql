@@ -47,6 +47,7 @@ CREATE TABLE IF NOT EXISTS log_analysis
     `app_state` String COMMENT 'App 状态',
     `app_version` String COMMENT '应用版本',
     `app_crashed_reason` String COMMENT 'App崩溃原因',
+    `properties` String DEFAULT '' COMMENT '完整properties JSON，保留所有自定义字段',
     `brand` String COMMENT '设备品牌',
     `browser` String COMMENT '浏览器',
     `browser_version` String COMMENT '浏览器版本',

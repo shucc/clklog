@@ -29,6 +29,8 @@ public class LogBean {
     String libMethod = "";
     String libVersion = "";
     //properties
+    /** 完整的 properties JSON，保留所有自定义字段. */
+    String properties = "";
     String timezoneOffset = "";
     String screenHeight = "";
     String screenWidth = "";

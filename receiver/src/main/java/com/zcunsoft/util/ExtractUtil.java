@@ -143,6 +143,7 @@ public class ExtractUtil {
             //properties
             if (json.has("properties")) {
                 JsonNode properties = json.get("properties");
+                logBean.setProperties(properties.toString());
                 if (properties.has("$timezone_offset")) {
                     logBean.setTimezoneOffset(properties.get("$timezone_offset").asText());
                 }

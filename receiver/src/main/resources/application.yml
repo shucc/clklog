@@ -34,6 +34,9 @@ spring:
       username: ${clickhouse_user}
       password: ${clickhouse_pass}
 receiver:
+  # events 视图自动刷新间隔（毫秒），新增自定义字段后无需手动重建视图
+  events-view-refresh-ms: 60000
+  events-view-initial-delay-ms: 10000
   thread-count: 2
   project-list: clklogapp
   resource-path:

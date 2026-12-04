@@ -57,6 +57,9 @@ clklog-common:
   access-control-allow-origin-patterns: "*"
 clklog-api:
   project-name: clklogapp
+  sql-query:
+    max-rows: 1000
+    timeout-seconds: 30
   lib-type-map:
     all: all,全部
     android: Android,安卓

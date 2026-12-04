@@ -6,6 +6,7 @@ import visitorAnalysis from "./modules/visitor-analysis";
 import accessAnalysis from "./modules/access-analysis";
 import userBehavior from "./modules/user-behavior";
 import systemManageRouter from "./modules/system-manage";
+import sqlQueryRouter from "./modules/sql-query";
 export const constantRoutes = [
   {
     path: "/redirect",
@@ -85,6 +86,7 @@ export const asyncRoutes = [
   visitorAnalysis,
   accessAnalysis,
   userBehavior,
+  sqlQueryRouter,
   {
     path: "/crashAnalysis",
     component: Layout,
